@@ -65,7 +65,7 @@ export default function Footer() {
         <div className="overflow-hidden rounded-2xl border border-white/10 sm:col-span-2 lg:col-span-1">
           <iframe
             title="SERV Pickleball Club location"
-            src={`https://share.google/2sVd1v5uYrG3wUtHp`}
+            src={`https://www.google.com/maps?q=${encodeURIComponent(ADDRESS)}&output=embed`}
             width="100%"
             height="220"
             style={{ border: 0, display: 'block' }}
